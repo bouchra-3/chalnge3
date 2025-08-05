@@ -1,0 +1,139 @@
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  padding: 4rem 2rem;
+  background: linear-gradient(to right top, #e0f7fa, #ffffff);
+  min-height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.character-card {
+  background: #e9ec99;
+  border-radius: 24px;
+  padding: 1.8rem;
+  box-shadow: 0 6px 20px rgba(31, 30, 30, 0.08);
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.character-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 12px 28px rgba(145, 180, 240, 0.15);
+}
+
+
+.character-image {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 0.75rem;
+  transition: transform 0.25s ease;
+  cursor: pointer;
+}
+
+.character-image:hover {
+  transform: scale(1.08);
+}
+
+
+.character-info h3 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: #2a3b4c;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.character-info p {
+  font-size: 1rem;
+  color: #4d5d6c;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+
+.character-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.character-actions button {
+  padding: 0.7rem 1.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.character-actions button:first-child {
+  background-color: #2196f3;
+  color: white;
+}
+
+.character-actions button:first-child:hover {
+  background-color: #1976d2;
+  transform: scale(1.05);
+}
+
+
+.character-actions button:last-child {
+  background-color: #f44336;
+  color: white;
+}
+
+.character-actions button:last-child:hover {
+  background-color: #d32f2f;
+  transform: scale(1.05);
+}
+
+
+.edit-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.edit-inputs input {
+  padding: 0.6rem 1rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.edit-inputs input:focus {
+  border-color: #64b5f6;
+  outline: none;
+}
+
+.edit-inputs button {
+  margin-top: 0.7rem;
+  background-color: #4caf50;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.edit-inputs button:hover {
+  background-color: #388e3c;
+  transform: scale(1.04);
+}

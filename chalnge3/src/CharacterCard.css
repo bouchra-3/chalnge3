@@ -1,0 +1,115 @@
+.character-card {
+  background: #fdfaf6;
+  border: 1px solid #d6cdc4;
+  border-radius: 16px;
+  padding: 1.8rem;
+  margin: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  text-align: center;
+  max-width: 320px;
+  transition: box-shadow 0.3s ease;
+}
+
+.character-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.character-image {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.character-image:hover {
+  transform: scale(1.03);
+}
+
+.character-info h3 {
+  font-size: 1.6rem;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+.character-info p {
+  font-size: 1.05rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.character-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.character-actions button {
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+.character-actions button:first-child {
+  background-color: #e8d8c3;
+  color: #4b5563;
+}
+
+.character-actions button:first-child:hover {
+  background-color: #d2c1ad;
+}
+
+
+.character-actions button:last-child {
+  background-color: #d98280;
+  color: white;
+}
+
+.character-actions button:last-child:hover {
+  background-color: #bf5c5a;
+}
+
+.edit-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.edit-inputs input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d6cdc4;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: white;
+  color: #4b5563;
+  transition: border-color 0.3s ease;
+}
+
+.edit-inputs input:focus {
+  border-color: #a8c5a1;
+  outline: none;
+}
+
+.edit-inputs button {
+  background-color: #a8c5a1;
+  color: white;
+  font-weight: bold;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.edit-inputs button:hover {
+  background-color: #7ba879;
+}
